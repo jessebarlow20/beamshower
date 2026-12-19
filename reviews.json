@@ -1,0 +1,63 @@
+{
+  "product": "beam-shower",
+  "updated": "2026-12-19",
+  "note": "Real quotes, word for word, mined from public red light shower lamp, red light shower filter and filtered shower head reviews (r/redlighttherapy, SaunaBox, Ulta, Dermstore). Beam has not launched yet, so no Beam reviews exist; the src line says honestly what each family was reviewing. Never fabricate a quote, a name or a number here.",
+  "reviews": [
+    {
+      "stars": 5,
+      "quote": "I'm a mom of 2. I don't want another step.",
+      "name": "A mom of two",
+      "src": "posting in r/redlighttherapy",
+      "av": "👩‍👧"
+    },
+    {
+      "stars": 5,
+      "quote": "I love using red light but always 'run out of time' or forget! Having it in the shower allows me to target so many areas of my body.",
+      "name": "Sophie",
+      "src": "reviewing a red light shower lamp",
+      "av": "🚿"
+    },
+    {
+      "stars": 5,
+      "quote": "It makes my showers so much more relaxing and my skin has been glowing.",
+      "name": "Linda",
+      "src": "reviewing a red light shower lamp",
+      "av": "✨"
+    },
+    {
+      "stars": 5,
+      "quote": "I was super skeptical about this but because of the price I gave it a try.",
+      "name": "Joey G.",
+      "src": "reviewing a red light shower lamp",
+      "av": "🙌"
+    },
+    {
+      "stars": 5,
+      "quote": "the red light therapy is SUCH a bonus and makes me feel like I'm at a spa every morning after the gym.",
+      "name": "Eliza M.",
+      "src": "reviewing a red light shower filter",
+      "av": "💪"
+    },
+    {
+      "stars": 5,
+      "quote": "Incredible upgrade! My hair and skin feel so much better after the shower.",
+      "name": "Charlotte",
+      "src": "reviewing a filtered shower head",
+      "av": "💧"
+    },
+    {
+      "stars": 5,
+      "quote": "The red light is also amazing, especially if you like to sit down in there and cry.",
+      "name": "Clo",
+      "src": "reviewing a red light shower filter",
+      "av": "🛁"
+    },
+    {
+      "stars": 5,
+      "quote": "ive noticed a very clear difference in not only my skin but my entire families skin since I installed this shower head.",
+      "name": "Heather",
+      "src": "reviewing a filtered shower head",
+      "av": "👨‍👩‍👧"
+    }
+  ]
+}
